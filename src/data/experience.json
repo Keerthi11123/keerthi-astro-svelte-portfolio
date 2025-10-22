@@ -1,0 +1,131 @@
+[
+  {
+    "role": "Diagnostic Technician",
+    "company": "Jabil Inc",
+    "location": "USA",
+    "period": "Jun 2025 \u2013 Present",
+    "stack": [
+      "Linux",
+      "Diagnostics",
+      "PCB",
+      "SOPs"
+    ],
+    "bullets": [
+      "Automated diagnostics for servers and racks; +20% fault isolation, +15% first\u2011pass yield.",
+      "Optimized scripts/fixtures; \u221215% cycle time with compliance maintained.",
+      "Debugged mixed\u2011signal PCBs with oscilloscopes, boundary\u2011scan, and Linux tools."
+    ]
+  },
+  {
+    "role": "Software Engineer Intern",
+    "company": "University of Cincinnati",
+    "location": "Cincinnati, OH",
+    "period": "Jan 2025 \u2013 Apr 2025",
+    "stack": [
+      "FastAPI",
+      "AWS Lambda/SQS",
+      "SQLAlchemy",
+      "Pydantic",
+      "CI/CD"
+    ],
+    "bullets": [
+      "FastAPI microservices for lab-results ingestion; +25% EMR integration efficiency.",
+      "pytest + GitHub Actions reduced release cycles by 30%."
+    ]
+  },
+  {
+    "role": "Data Engineer",
+    "company": "LTIMindtree",
+    "location": "Hyderabad, IN",
+    "period": "Jun 2022 \u2013 Jul 2023",
+    "stack": [
+      "ADF",
+      "Databricks",
+      "SQL",
+      "Power BI"
+    ],
+    "bullets": [
+      "Built ETL on Azure; optimized SQL for financial datasets.",
+      "KPIs dashboards reducing reporting latency by 35%."
+    ]
+  },
+  {
+    "role": "Program Analyst Trainee",
+    "company": "Cognizant",
+    "location": "Hyderabad, IN",
+    "period": "Jan 2022 \u2013 Jun 2022",
+    "stack": [
+      "Java",
+      "SQL",
+      "JavaScript"
+    ],
+    "bullets": [
+      "Full-stack solutions; automated analytics reporting.",
+      "SQL refactors + caching improved response times."
+    ]
+  },
+  {
+    "role": "Full\u2011stack Engineer",
+    "company": "TechSoft Solutions",
+    "location": "Hyderabad, IN",
+    "period": "Jul 2022 \u2013 Jul 2023",
+    "stack": [
+      "FastAPI",
+      "Kafka",
+      "PostgreSQL",
+      "Elasticsearch",
+      "Docker",
+      "K8s"
+    ],
+    "bullets": [
+      "JWT\u2011secured REST APIs and async Kafka pipelines.",
+      "Elasticsearch + Postgres cut query times by 40%; Docker + K8s deployments."
+    ]
+  },
+  {
+    "role": "Data Engineering Co\u2011op",
+    "company": "TCS (Tata Consultancy Services)",
+    "location": "Hyderabad, IN",
+    "period": "Jan 2021 \u2013 Jun 2021",
+    "stack": [
+      "Python",
+      "SQL",
+      "S3",
+      "Dashboards"
+    ],
+    "bullets": [
+      "Ingestion pipelines RDBMS\u2192S3; data quality checks.",
+      "Internal SLA/incident dashboards."
+    ]
+  },
+  {
+    "role": "AI/ML Co\u2011op",
+    "company": "MedPlus Health Services",
+    "location": "Hyderabad, IN",
+    "period": "Jul 2020 \u2013 Dec 2020",
+    "stack": [
+      "scikit\u2011learn",
+      "Pandas",
+      "Governance"
+    ],
+    "bullets": [
+      "Prescription anomaly model; +9% AUC via feature engineering.",
+      "Reproducible training scripts and governance docs."
+    ]
+  },
+  {
+    "role": "Software Co\u2011op",
+    "company": "Airtel Digital",
+    "location": "Hyderabad, IN",
+    "period": "Jan 2020 \u2013 Jun 2020",
+    "stack": [
+      "React",
+      "Python",
+      "SQL"
+    ],
+    "bullets": [
+      "Admin tools to monitor events/APIs; \u221225% triage time.",
+      "SQL jobs for engagement metrics aggregation."
+    ]
+  }
+]

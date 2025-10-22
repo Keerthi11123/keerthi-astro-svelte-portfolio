@@ -1,0 +1,98 @@
+[
+  {
+    "title": "NOVARAG \u2014 Ask Any Questions",
+    "description": "Modular RAG (.NET 8 + FastAPI AI). JWT auth, ChromaDB, SentenceTransformers, flan\u2011t5 via LangChain.",
+    "tags": [
+      "RAG",
+      "FastAPI",
+      ".NET",
+      "LangChain",
+      "ChromaDB",
+      "T5"
+    ],
+    "links": {}
+  },
+  {
+    "title": "AI Research Assistant",
+    "description": "Local privacy\u2011first RAG pipeline for PDFs/Web.",
+    "tags": [
+      "RAG",
+      "LLM",
+      "LangChain"
+    ],
+    "links": {}
+  },
+  {
+    "title": "Brain Tumor Detection (MRI)",
+    "description": "TensorFlow/Keras CNN with tf.data and augmentation.",
+    "tags": [
+      "TensorFlow",
+      "Keras",
+      "CNN"
+    ],
+    "links": {}
+  },
+  {
+    "title": "Amazon Prime \u2014 Power BI",
+    "description": "E2E BI with Power Query, DAX, star schema.",
+    "tags": [
+      "Power BI",
+      "DAX"
+    ],
+    "links": {}
+  },
+  {
+    "title": "British Airways \u2014 Tableau",
+    "description": "Interactive sentiment dashboard.",
+    "tags": [
+      "Tableau",
+      "Analytics"
+    ],
+    "links": {}
+  },
+  {
+    "title": "SQL Diabetes Analysis",
+    "description": "Readmissions, LOS, medication utilization.",
+    "tags": [
+      "SQL",
+      "Healthcare"
+    ],
+    "links": {}
+  },
+  {
+    "title": "Netflix Churn",
+    "description": "Classification with RF/XGB, ROC\u2011AUC ~0.88.",
+    "tags": [
+      "ML",
+      "Classification"
+    ],
+    "links": {}
+  },
+  {
+    "title": "Credit Card Fraud",
+    "description": "Imbalanced learning with SMOTE + RF.",
+    "tags": [
+      "Fraud",
+      "Python"
+    ],
+    "links": {}
+  },
+  {
+    "title": "IMDb Sentiment",
+    "description": "TF\u2011IDF + Logistic, Streamlit app.",
+    "tags": [
+      "NLP",
+      "Streamlit"
+    ],
+    "links": {}
+  },
+  {
+    "title": "Loan Default \u2014 ANN",
+    "description": "Keras ANN with class balancing.",
+    "tags": [
+      "Deep Learning",
+      "Keras"
+    ],
+    "links": {}
+  }
+]
